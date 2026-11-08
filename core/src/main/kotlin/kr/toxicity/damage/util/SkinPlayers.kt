@@ -30,7 +30,8 @@ object SkinPlayers {
         core.javaClass.classLoader.loadClass("kr.gomsv.kokonutCore.api.util.ServerNicknameUtil")
     }
     private val identifierToUuid by lazy { nicknameApi.getMethod("identifierToUuid", String::class.java) }
-    private val uuidToNickname by lazy { nicknameApi.getMethod("uuidToNickname", UUID::class.java) }
+    // Non-blocking Core cache (Optional<String>, or null while loading): no DB query per online player.
+    private val cachedNickname by lazy { nicknameApi.getMethod("cachedNickname", UUID::class.java) }
 
     fun find(identifier: String): Player? {
         Bukkit.getPlayerExact(identifier)?.let { return it }
@@ -40,7 +41,7 @@ object SkinPlayers {
 
     fun names(): List<String> {
         return Bukkit.getOnlinePlayers().flatMap { player ->
-            val nickname = uuidToNickname.invoke(null, player.uniqueId) as? String
+            val nickname = (cachedNickname.invoke(null, player.uniqueId) as? java.util.Optional<*>)?.orElse(null) as? String
             listOfNotNull(player.name, nickname?.takeIf(String::isNotBlank))
         }.distinct()
     }
