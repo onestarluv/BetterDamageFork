@@ -54,11 +54,11 @@ class NexoSkinCoupons : Listener, AutoCloseable {
         val current = player.inventory.getItem(slot)
         if (current == null || current.amount < 1 || !current.isSimilar(expected) ||
             NexoItems.idFromItem(current) != "${id}_coupon") {
-            player.audience().warn("쿠폰이 이동되어 사용을 취소했습니다. 다시 우클릭해주세요.")
+            player.audience().warn("쿠폰이 이동되어 사용을 취소했습니다. 다시 우클릭해주십시오.")
             return
         }
         val user = luckPerms.userManager.getUser(player.uniqueId) ?: run {
-            player.audience().warn("권한 데이터를 불러오는 중입니다. 잠시 후 다시 시도해주세요.")
+            player.audience().warn("권한 데이터를 불러오는 중입니다. 잠시 후 다시 시도해주십시오.")
             return
         }
         val data = user.data()
@@ -74,7 +74,7 @@ class NexoSkinCoupons : Listener, AutoCloseable {
             data.remove(node)
             previous.forEach { data.add(it) }
             error.handle("쿠폰 권한 저장 요청에 실패했습니다.")
-            player.audience().warn("쿠폰을 사용하지 못했습니다. 잠시 후 다시 시도해주세요.")
+            player.audience().warn("쿠폰을 사용하지 못했습니다. 잠시 후 다시 시도해주십시오.")
             return
         }
         val transaction = CouponTransaction(saved) {
@@ -108,7 +108,7 @@ class NexoSkinCoupons : Listener, AutoCloseable {
                 if (consumed) {
                     player.audience().info("${skin.displayName()} 데미지 스킨을 획득했습니다.")
                     player.playSound(player.location, Sound.ENTITY_PLAYER_LEVELUP, SoundCategory.MASTER, 1f, 1f)
-                } else player.audience().warn("쿠폰이 이동되어 사용을 취소했습니다. 다시 우클릭해주세요.")
+                } else player.audience().warn("쿠폰이 이동되어 사용을 취소했습니다. 다시 우클릭해주십시오.")
             }
         }
     }

@@ -45,7 +45,7 @@ object SkinMenu : Listener {
             return false
         }
         val data = PlayerManagerImpl.player(player.uniqueId)?.data() ?: run {
-            player.audience().warn("플레이어 데이터를 불러오는 중입니다. 잠시 후 다시 시도해주세요.")
+            player.audience().warn("플레이어 데이터를 불러오는 중입니다. 잠시 후 다시 시도해주십시오.")
             return false
         }
         val skins = data.skins().sortedBy { it.displayName() }
@@ -113,7 +113,7 @@ object SkinMenu : Listener {
                     if (skin != null && data.selectedSkin()?.name() == skin.name()) return@onPlayerThread
                     if (skin != null && data.select(skin))
                         player.audience().info("${skin.displayName()} 데미지 스킨을 장착했습니다.")
-                    else player.audience().warn("해당 스킨을 장착할 수 없습니다. 권한과 스킨 설정을 확인해주세요.")
+                    else player.audience().warn("해당 스킨을 장착할 수 없습니다. 권한과 스킨 설정을 확인해주십시오.")
                 }
             }
             if (!render(player, page)) player.closeInventory()

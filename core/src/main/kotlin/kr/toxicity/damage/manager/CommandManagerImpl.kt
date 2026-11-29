@@ -24,7 +24,7 @@ object CommandManagerImpl : CommandManager {
                     ctx.context().sender().audience().warn("명령어를 사용할 권한이 없습니다.")
                 }
                 registerHandler(NoSuchCommandException::class.java) { ctx ->
-                    ctx.context().sender().audience().warn("존재하지 않는 명령어입니다. /데미지스킨을 사용해주세요.")
+                    ctx.context().sender().audience().warn("존재하지 않는 명령어입니다. /데미지스킨을 사용해주십시오.")
                 }
                 registerHandler(InvalidCommandSenderException::class.java) { ctx ->
                     ctx.context().sender().audience().warn("게임 내 플레이어만 사용할 수 있습니다.")
@@ -33,7 +33,7 @@ object CommandManagerImpl : CommandManager {
                     ctx.context().sender().audience().warn("사용법: /${ctx.exception().correctSyntax()}")
                 }
                 registerHandler(ArgumentParseException::class.java) { ctx ->
-                    ctx.context().sender().audience().warn("입력값을 확인해주세요.")
+                    ctx.context().sender().audience().warn("입력값을 확인해주십시오.")
                 }
                 registerHandler(CommandExecutionException::class.java) { ctx ->
                     ctx.exception().handle("명령어 처리 중 오류가 발생했습니다.")
