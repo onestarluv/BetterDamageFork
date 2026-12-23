@@ -37,7 +37,7 @@ internal class CouponConfirmationDialog {
                 .canCloseWithEscape(true)
                 .afterAction(DialogBase.DialogAfterAction.CLOSE)
                 .body(listOf(DialogBody.plainMessage(Component.text(
-                    "$skinName 쿠폰을 사용하시겠습니까?\n확인하면 쿠폰 1개를 소모하고 해당 스킨을 획득합니다.\n취소하면 쿠폰을 사용하지 않습니다."
+                    "$skinName 쿠폰을 사용하시겠습니까?\n확인하면 쿠폰 1개를 소모하고 해당 스킨을 획득합니다."
                 )))).build())
                 .type(DialogType.confirmation(
                     ActionButton.builder(Component.text("확인", NamedTextColor.GREEN))
