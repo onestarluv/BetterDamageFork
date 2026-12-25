@@ -13,7 +13,7 @@ class DamagePlayerImpl(
 ) : DamagePlayer {
 
     private val data = player.uniqueId.toPlayerData()
-    private var lastSavedSkin = data.savedSkin()?.name()
+    private val saver = SelectionSaver(data) { it.save(player.uniqueId) }
 
     fun reload() {
         data.reload()
@@ -26,19 +26,17 @@ class DamagePlayerImpl(
         save()
     }
 
+    init {
+        // 퇴장 때까지 미루면 다음 서버가 옛 장착을 먼저 읽을 수 있다. 실패하면 자동 저장이 다시 시도한다.
+        data.changed = { async { save() } }
+    }
+
     override fun player(): Player = player
     override fun data(): DamagePlayerData = data
 
     override fun save() {
-        synchronized(data) {
-            val selected = data.savedSkin()?.name()
-            if (selected == lastSavedSkin) return
-            runCatching {
-                data.save(player.uniqueId)
-                lastSavedSkin = selected
-            }.onFailure {
-                it.handle("${player.name} (${player.uniqueId})님의 장착 정보를 저장하지 못했습니다.")
-            }
+        runCatching(saver::save).onFailure {
+            it.handle("${player.name} (${player.uniqueId})님의 장착 정보를 저장하지 못했습니다.")
         }
     }
 

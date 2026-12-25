@@ -17,6 +17,10 @@ class DamagePlayerDataImpl(
         DamageSkinManagerImpl.allNames().mapNotNull(DamageSkinManagerImpl::skin)
     }
 ) : DamagePlayerData {
+    /** 장착·해제 직후 부른다. */
+    @Volatile
+    var changed: () -> Unit = {}
+
     override fun skins(): Collection<DamageSkin> = Collections.unmodifiableList(available().filter(owns))
 
     @Synchronized
@@ -24,10 +28,10 @@ class DamagePlayerDataImpl(
         selected = selected?.let { DamageSkinManagerImpl.skin(it.name()) }
     }
 
-    @Synchronized
     override fun select(skin: DamageSkin): Boolean {
         if (!owns(skin)) return false
-        selected = skin
+        synchronized(this) { selected = skin }
+        changed()
         return true
     }
 
@@ -35,8 +39,13 @@ class DamagePlayerDataImpl(
     @Synchronized
     override fun selectedSkin(): DamageSkin? = selected?.takeIf(owns)
 
-    @Synchronized
-    override fun clearSelection() { selected = null }
+    override fun clearSelection() {
+        synchronized(this) { selected = null }
+        changed()
+    }
+
+    /** 저장용 사본. DB를 기다리는 동안 원본을 잠그지 않는다. */
+    fun snapshot() = DamagePlayerDataImpl(uuid, savedSkin(), owns, available)
 
     // Saving also works after the player disconnects.
     @Synchronized
