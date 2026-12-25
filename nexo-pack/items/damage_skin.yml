@@ -1,0 +1,391 @@
+breeze_coupon:
+  itemname: '<#FFBF7A>브리즈 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 브리즈 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/breeze.png
+  Components:
+    tooltip_style: minecraft:rare
+
+halloween_coupon:
+  itemname: '<#FFBF7A>할로윈 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 할로윈 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/halloween.png
+  Components:
+    tooltip_style: minecraft:rare
+
+heart_coupon:
+  itemname: '<#FFBF7A>하트 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 하트 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/heart.png
+  Components:
+    tooltip_style: minecraft:rare
+
+korean_coupon:
+  itemname: '<#FFBF7A>한글 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 한글 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/korean.png
+  Components:
+    tooltip_style: minecraft:rare
+
+pumpkin_coupon:
+  itemname: '<#FFBF7A>호박 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 호박 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/pumpkin.png
+  Components:
+    tooltip_style: minecraft:rare
+
+sculk_coupon:
+  itemname: '<#FFBF7A>스컬크 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 스컬크 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/sculk.png
+  Components:
+    tooltip_style: minecraft:rare
+
+soul_coupon:
+  itemname: '<#FFBF7A>소울 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 소울 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/soul.png
+  Components:
+    tooltip_style: minecraft:rare
+
+tiger_coupon:
+  itemname: '<#FFBF7A>호랑이 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 호랑이 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/tiger.png
+  Components:
+    tooltip_style: minecraft:rare
+
+cherry_coupon:
+  itemname: '<#FFBF7A>벚꽃 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 벚꽃 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/cherry.png
+  Components:
+    tooltip_style: minecraft:rare
+
+amethyst_coupon:
+  itemname: '<#FFBF7A>자수정 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 자수정 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/amethyst.png
+  Components:
+    tooltip_style: minecraft:rare
+
+bee_coupon:
+  itemname: '<#FFBF7A>꿀벌 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 꿀벌 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/bee.png
+  Components:
+    tooltip_style: minecraft:rare
+
+bamboo_coupon:
+  itemname: '<#FFBF7A>대나무 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 대나무 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/bamboo.png
+  Components:
+    tooltip_style: minecraft:rare
+
+christmas_coupon:
+  itemname: '<#FFBF7A>크리스마스 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 크리스마스 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/christmas.png
+  Components:
+    tooltip_style: minecraft:rare
+
+mushroom_coupon:
+  itemname: '<#FFBF7A>버섯 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 버섯 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/mushroom.png
+  Components:
+    tooltip_style: minecraft:rare
+
+bone_coupon:
+  itemname: '<#FFBF7A>뼈 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 뼈 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/bone.png
+  Components:
+    tooltip_style: minecraft:rare
+
+lava_coupon:
+  itemname: '<#FFBF7A>용암 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 용암 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/lava.png
+  Components:
+    tooltip_style: minecraft:rare
+
+redstone_coupon:
+  itemname: '<#FFBF7A>레드스톤 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 레드스톤 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/redstone.png
+  Components:
+    tooltip_style: minecraft:rare
+
+rainbow_coupon:
+  itemname: '<#FFBF7A>무지개 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 무지개 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/rainbow.png
+  Components:
+    tooltip_style: minecraft:rare
+
+gold_coupon:
+  itemname: '<#FFBF7A>황금 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 황금 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/gold.png
+  Components:
+    tooltip_style: minecraft:rare
+
+wave_coupon:
+  itemname: '<#FFBF7A>파도 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 파도 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/wave.png
+  Components:
+    tooltip_style: minecraft:rare
+
+sheep_coupon:
+  itemname: '<#FFBF7A>양 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 양 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/sheep.png
+  Components:
+    tooltip_style: minecraft:rare
+
+panda_coupon:
+  itemname: '<#FFBF7A>판다 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 판다 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/panda.png
+  Components:
+    tooltip_style: minecraft:rare
+
+watermelon_coupon:
+  itemname: '<#FFBF7A>수박 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 수박 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/watermelon.png
+  Components:
+    tooltip_style: minecraft:rare
+
+starry_coupon:
+  itemname: '<#FFBF7A>별밤 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 별밤 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/starry.png
+  Components:
+    tooltip_style: minecraft:rare
+
+cake_coupon:
+  itemname: '<#FFBF7A>케이크 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 케이크 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/cake.png
+  Components:
+    tooltip_style: minecraft:rare
+
+tnt_coupon:
+  itemname: '<#FFBF7A>다이너마이트 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 다이너마이트 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/tnt.png
+  Components:
+    tooltip_style: minecraft:rare
+
+neon_coupon:
+  itemname: '<#FFBF7A>네온 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 네온 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/neon.png
+  Components:
+    tooltip_style: minecraft:rare
+
+stonebrick_coupon:
+  itemname: '<#FFBF7A>돌벽돌 데미지 스킨 쿠폰'
+  lore:
+    - '<#86ddd0>✦ 장신구 <dark_gray>· <gray>쿠폰'
+    - ''
+    - '<gray>사용 시 돌벽돌 데미지 스킨을 획득한다.'
+    - '<red>(중복사용 불가)'
+    - ''
+  material: IRON_INGOT
+  Pack:
+    texture: minecraft:damage_skin/stonebrick.png
+  Components:
+    tooltip_style: minecraft:rare

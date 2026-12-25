@@ -96,6 +96,31 @@ LuckPerms API로 권한을 비동기 저장한 뒤 원래 슬롯의 쿠폰을 �
 | 스컬크 | `sculk.png` | `betterdamage.skin.sculk` |
 | 영혼 | `soul.png` | `betterdamage.skin.soul` |
 | 호랑이 | `tiger.png` | `betterdamage.skin.tiger` |
+| 벚꽃 | `cherry.png` | `betterdamage.skin.cherry` |
+| 자수정 | `amethyst.png` | `betterdamage.skin.amethyst` |
+| 꿀벌 | `bee.png` | `betterdamage.skin.bee` |
+| 대나무 | `bamboo.png` | `betterdamage.skin.bamboo` |
+| 크리스마스 | `christmas.png` | `betterdamage.skin.christmas` |
+| 버섯 | `mushroom.png` | `betterdamage.skin.mushroom` |
+| 뼈 | `bone.png` | `betterdamage.skin.bone` |
+| 용암 | `lava.png` | `betterdamage.skin.lava` |
+| 레드스톤 | `redstone.png` | `betterdamage.skin.redstone` |
+| 무지개 | `rainbow.png` | `betterdamage.skin.rainbow` |
+| 황금 | `gold.png` | `betterdamage.skin.gold` |
+| 파도 | `wave.png` | `betterdamage.skin.wave` |
+| 양 | `sheep.png` | `betterdamage.skin.sheep` |
+| 판다 | `panda.png` | `betterdamage.skin.panda` |
+| 수박 | `watermelon.png` | `betterdamage.skin.watermelon` |
+| 별밤 | `starry.png` | `betterdamage.skin.starry` |
+| 케이크 | `cake.png` | `betterdamage.skin.cake` |
+| 다이너마이트 | `tnt.png` | `betterdamage.skin.tnt` |
+| 네온 | `neon.png` | `betterdamage.skin.neon` |
+| 돌벽돌 | `stonebrick.png` | `betterdamage.skin.stonebrick` |
+
+벚꽃부터 돌벽돌까지 20종의 그림과 16x16 쿠폰 아이콘은 `py tools/gen_skins.py`로 만듭니다
+(`--preview <png>`는 모든 스킨을 나란히 놓은 비교 그림). 쿠폰은 `nexo-pack/`에 있으며
+`nexo-pack/items/damage_skin.yml`은 서버 `plugins/Nexo/items/equipment/`,
+`nexo-pack/pack/`은 서버 `plugins/Nexo/pack/`에 복사한 뒤 Nexo를 다시 불러옵니다.
 
 ### 권한과 장착
 스킨 소유 여부는 `betterdamage.skin.<스킨 ID>` 권한으로 판단합니다.

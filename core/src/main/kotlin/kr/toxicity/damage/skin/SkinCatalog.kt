@@ -19,7 +19,27 @@ object SkinCatalog {
         "pumpkin" to "호박",
         "sculk" to "스컬크",
         "soul" to "영혼",
-        "tiger" to "호랑이"
+        "tiger" to "호랑이",
+        "cherry" to "벚꽃",
+        "amethyst" to "자수정",
+        "bee" to "꿀벌",
+        "bamboo" to "대나무",
+        "christmas" to "크리스마스",
+        "mushroom" to "버섯",
+        "bone" to "뼈",
+        "lava" to "용암",
+        "redstone" to "레드스톤",
+        "rainbow" to "무지개",
+        "gold" to "황금",
+        "wave" to "파도",
+        "sheep" to "양",
+        "panda" to "판다",
+        "watermelon" to "수박",
+        "starry" to "별밤",
+        "cake" to "케이크",
+        "tnt" to "다이너마이트",
+        "neon" to "네온",
+        "stonebrick" to "돌벽돌"
     )
 
     private val retiredIds = setOf("default_skin", "peach", "pixel_white", "emerald", "starlight",

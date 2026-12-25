@@ -11,7 +11,11 @@ class SkinCatalogTest {
 
     @Test
     fun `bundled skins have korean display names and valid transparent digit strips`() {
-        assertEquals(setOf("breeze", "default", "halloween", "heart", "korean", "pumpkin", "sculk", "soul", "tiger"),
+        assertEquals(setOf("breeze", "default", "halloween", "heart", "korean", "pumpkin", "sculk", "soul", "tiger",
+            "cherry", "amethyst", "bee", "bamboo", "christmas",
+            "mushroom", "bone", "lava", "redstone", "rainbow",
+            "gold", "wave", "sheep", "panda", "watermelon",
+            "starry", "cake", "tnt", "neon", "stonebrick"),
             SkinCatalog.bundledSkins.keys)
         SkinCatalog.bundledSkins.forEach { (id, name) ->
             assertTrue(name.any { it in '가'..'힣' }, id)
