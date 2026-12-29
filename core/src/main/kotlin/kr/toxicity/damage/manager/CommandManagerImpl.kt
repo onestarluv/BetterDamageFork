@@ -9,6 +9,9 @@ import org.bukkit.entity.Player
 import org.incendo.cloud.bukkit.CloudBukkitCapabilities
 import org.incendo.cloud.execution.ExecutionCoordinator
 import org.incendo.cloud.paper.LegacyPaperCommandManager
+import io.leangen.geantyref.TypeToken
+import kr.toxicity.damage.util.KoreanWord
+import org.incendo.cloud.parser.standard.StringParser
 import org.incendo.cloud.parser.standard.StringParser.stringParser
 import org.incendo.cloud.suggestion.SuggestionProvider.blockingStrings
 import org.incendo.cloud.exception.*
@@ -44,8 +47,11 @@ object CommandManagerImpl : CommandManager {
                     ctx.context().sender().audience().warn("명령어 처리 중 오류가 발생했습니다.")
                 }
             }
-            if (hasCapability(CloudBukkitCapabilities.NATIVE_BRIGADIER)) registerBrigadier()
-            else if (hasCapability(CloudBukkitCapabilities.ASYNCHRONOUS_COMPLETION)) registerAsynchronousCompletions()
+            if (hasCapability(CloudBukkitCapabilities.NATIVE_BRIGADIER)) {
+                registerBrigadier()
+                // 이 명령어의 문자열 인자(별명, 스킨 이름)는 모두 한 단어다
+                brigadierManager().registerMapping(object : TypeToken<StringParser<CommandSender>>() {}) { it.toConstant(KoreanWord).cloudSuggestions() }
+            } else if (hasCapability(CloudBukkitCapabilities.ASYNCHRONOUS_COMPLETION)) registerAsynchronousCompletions()
         }
         val root = manager.commandBuilder("데미지스킨", "bd", "betterdamage")
         manager.command(root.permission("betterdamage.gui").senderType(Player::class.java).handler { ctx ->
